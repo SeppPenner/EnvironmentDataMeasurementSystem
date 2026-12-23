@@ -1,4 +1,4 @@
-FROM arm32v7/node:latest
+FROM arm32v7/node:22
 WORKDIR /environmentsystem
 COPY . /environmentsystem
 VOLUME /environmentsystem
